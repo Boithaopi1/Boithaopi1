@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Boithaopi Mphethi 
+A student in Studying Information Technology
 <!--
 **Boithaopi1/Boithaopi1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
