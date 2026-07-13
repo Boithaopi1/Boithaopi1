@@ -1,8 +1,13 @@
 <h1>Hi, I'm Josh! <br/></h1>
+<h2>Information Technology Final year student</h2>
 
-<h2>👨‍💻 Network Projects:</h2>
+<h3>👨‍💻 Network Projects:</h3>
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
+- <b>Packet Tracer</b>
+  - [Enterprise Network Project Basic](https://github.com/Boithaopi1/EnterpriseNetworkProjectBasic)
+
+<h4>👨‍💻 Programming Projects</h4>
+
   
 
 
@@ -12,16 +17,4 @@
 
 
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
