@@ -1,4 +1,4 @@
-<h1>Hi, I'm Josh! <br/></h1>
+<h1>Hi, I'm Boithaopi! <br/></h1>
 <h2>Information Technology Final year student</h2>
 
 <h3>👨‍💻 Network Projects:</h3>
